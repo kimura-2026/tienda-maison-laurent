@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de compra | Maison Laurent</title>
+  <meta name="description" content="Carrito de compra de Maison Laurent: revisa tus prendas, ajusta cantidades y confirma el total antes de pagar.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Maison Laurent",
+    "description": "Marca francesa de ropa y accesorios contemporáneos.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18 Rue de Rivoli",
+      "addressLocality": "París",
+      "postalCode": "75004",
+      "addressCountry": "FR"
+    },
+    "telephone": "+33 1 42 00 18 44",
+    "email": "contacto@maisonlaurent.fr"
+  }
+  </script>
+</head>
+<body class="bg-white text-slate-800">
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-slate-900 focus:text-white focus:px-4 focus:py-2 focus:rounded">Saltar al contenido</a>
+
+  <header class="sticky top-0 z-40 bg-white border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-4 flex flex-wrap items-center gap-4">
+      <a href="index.html" class="text-xl font-semibold tracking-widest">MAISON LAURENT</a>
+      <form class="order-3 w-full sm:order-2 sm:w-auto sm:flex-1 sm:max-w-md" role="search">
+        <label for="buscar" class="sr-only">Buscar productos</label>
+        <input type="search" id="buscar" name="buscar" placeholder="Buscar productos" class="w-full px-4 py-2 bg-slate-100 rounded-full focus:outline-none focus:ring-2 focus:ring-slate-900">
+      </form>
+      <nav class="order-2 ml-auto sm:order-3" aria-label="Cuenta de usuario">
+        <ul class="flex items-center gap-4 text-sm">
+          <li><a href="#" class="hover:underline">Mi cuenta</a></li>
+          <li><a href="carrito.html" class="hover:underline">Carrito (3)</a></li>
+        </ul>
+      </nav>
+    </div>
+    <nav class="border-t border-slate-100" aria-label="Navegación principal">
+      <ul class="mx-auto max-w-7xl px-4 py-3 flex flex-wrap gap-6 text-sm">
+        <li><a href="index.html" class="hover:underline">Inicio</a></li>
+        <li><a href="catalogo.html" class="hover:underline">Catálogo</a></li>
+        <li><a href="producto.html" class="hover:underline">Producto</a></li>
+        <li><a href="carrito.html" class="hover:underline">Carrito</a></li>
+        <li><a href="checkout.html" class="hover:underline">Pagar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="mx-auto max-w-7xl px-4 py-12">
+    <h1 class="text-3xl font-semibold">Carrito de compra</h1>
+    <p class="mt-2 text-slate-600">3 artículos en tu carrito.</p>
+
+    <div class="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-3">
+      <section class="lg:col-span-2" aria-labelledby="articulos-titulo">
+        <h2 id="articulos-titulo" class="sr-only">Artículos del carrito</h2>
+        <ul class="divide-y divide-slate-200 border-y border-slate-200">
+          <li class="flex gap-6 py-6">
+            <div class="w-24 h-24 shrink-0 bg-slate-100 rounded" role="img" aria-label="Abrigo Bastien, fotografía de producto"></div>
+            <div class="flex-1">
+              <h3 class="font-medium"><a href="producto.html" class="hover:underline">Abrigo Bastien</a></h3>
+              <p class="mt-1 text-sm text-slate-600">Talla M. Referencia ML-AB-0412</p>
+              <p class="mt-1 text-sm text-slate-600">Precio unitario: € 320</p>
+              <div class="mt-3 flex items-center gap-4">
+                <label for="cantidad-1" class="text-sm">Cantidad</label>
+                <input type="number" id="cantidad-1" name="cantidad-1" value="1" min="1" max="5" class="w-20 px-3 py-1 border border-slate-300 rounded">
+                <button type="button" class="text-sm text-slate-600 hover:underline">Quitar</button>
+              </div>
+            </div>
+            <p class="font-semibold">€ 320</p>
+          </li>
+
+          <li class="flex gap-6 py-6">
+            <div class="w-24 h-24 shrink-0 bg-slate-100 rounded" role="img" aria-label="Camisa Camille, fotografía de producto"></div>
+            <div class="flex-1">
+              <h3 class="font-medium"><a href="producto.html" class="hover:underline">Camisa Camille</a></h3>
+              <p class="mt-1 text-sm text-slate-600">Talla S. Referencia ML-CA-0188</p>
+              <p class="mt-1 text-sm text-slate-600">Precio unitario: € 98</p>
+              <div class="mt-3 flex items-center gap-4">
+                <label for="cantidad-2" class="text-sm">Cantidad</label>
+                <input type="number" id="cantidad-2" name="cantidad-2" value="2" min="1" max="5" class="w-20 px-3 py-1 border border-slate-300 rounded">
+                <button type="button" class="text-sm text-slate-600 hover:underline">Quitar</button>
+              </div>
+            </div>
+            <p class="font-semibold">€ 196</p>
+          </li>
+
+          <li class="flex gap-6 py-6">
+            <div class="w-24 h-24 shrink-0 bg-slate-100 rounded" role="img" aria-label="Botín Rivoli, fotografía de producto"></div>
+            <div class="flex-1">
+              <h3 class="font-medium"><a href="producto.html" class="hover:underline">Botín Rivoli</a></h3>
+              <p class="mt-1 text-sm text-slate-600">Talla 42. Referencia ML-BR-0725</p>
+              <p class="mt-1 text-sm text-slate-600">Precio unitario: € 265</p>
+              <div class="mt-3 flex items-center gap-4">
+                <label for="cantidad-3" class="text-sm">Cantidad</label>
+                <input type="number" id="cantidad-3" name="cantidad-3" value="1" min="1" max="5" class="w-20 px-3 py-1 border border-slate-300 rounded">
+                <button type="button" class="text-sm text-slate-600 hover:underline">Quitar</button>
+              </div>
+            </div>
+            <p class="font-semibold">€ 265</p>
+          </li>
+        </ul>
+
+        <a href="catalogo.html" class="mt-6 inline-block text-sm hover:underline">Seguir comprando</a>
+      </section>
+
+      <aside class="lg:col-span-1" aria-labelledby="resumen-titulo">
+        <div class="border border-slate-200 rounded-lg p-6 bg-slate-50">
+          <h2 id="resumen-titulo" class="text-lg font-semibold">Resumen del pedido</h2>
+          <dl class="mt-6 space-y-3 text-sm">
+            <div class="flex justify-between">
+              <dt>Subtotal sin impuestos</dt>
+              <dd>€ 650,83</dd>
+            </div>
+            <div class="flex justify-between">
+              <dt>IVA (20 %)</dt>
+              <dd>€ 130,17</dd>
+            </div>
+            <div class="flex justify-between">
+              <dt>Envío</dt>
+              <dd>Gratuito</dd>
+            </div>
+            <div class="flex justify-between border-t border-slate-300 pt-3 text-base font-semibold">
+              <dt>Total</dt>
+              <dd>€ 781,00</dd>
+            </div>
+          </dl>
+          <a href="checkout.html" class="mt-6 block bg-slate-900 text-white px-8 py-3 text-center font-medium rounded hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-900">Comprar</a>
+          <p class="mt-4 text-xs text-slate-600">Los impuestos se calculan sobre la dirección de envío. El pago se confirma en el paso siguiente.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 grid grid-cols-1 gap-8 sm:grid-cols-3">
+      <nav aria-label="Categorías">
+        <h2 class="text-sm font-semibold text-white uppercase tracking-wide">Categorías</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="catalogo.html" class="hover:text-white">Calzado</a></li>
+          <li><a href="catalogo.html" class="hover:text-white">Camisas</a></li>
+          <li><a href="catalogo.html" class="hover:text-white">Pantalones</a></li>
+          <li><a href="catalogo.html" class="hover:text-white">Accesorios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Información legal">
+        <h2 class="text-sm font-semibold text-white uppercase tracking-wide">Legal</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white">Términos y condiciones</a></li>
+          <li><a href="#" class="hover:text-white">Política de privacidad</a></li>
+          <li><a href="#" class="hover:text-white">Sobre la marca</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="contacto-titulo">
+        <h2 id="contacto-titulo" class="text-sm font-semibold text-white uppercase tracking-wide">Contacto</h2>
+        <address class="mt-3 space-y-2 text-sm not-italic">
+          <p>18 Rue de Rivoli, 75004 París</p>
+          <p><a href="mailto:contacto@maisonlaurent.fr" class="hover:text-white">contacto@maisonlaurent.fr</a></p>
+          <p><a href="tel:+33142001844" class="hover:text-white">+33 1 42 00 18 44</a></p>
+        </address>
+      </section>
+    </div>
+    <div class="border-t border-slate-800 px-4 py-6 text-center text-xs">
+      <p>Maison Laurent, prototipo de tienda online.</p>
+    </div>
+  </footer>
+</body>
+</html>

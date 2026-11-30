@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalizar compra | Maison Laurent</title>
+  <meta name="description" content="Finaliza tu compra en Maison Laurent en tres pasos: datos personales, direccion de envio y pago con tarjeta.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Maison Laurent",
+    "description": "Marca francesa de ropa y accesorios contemporáneos.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18 Rue de Rivoli",
+      "addressLocality": "París",
+      "postalCode": "75004",
+      "addressCountry": "FR"
+    },
+    "telephone": "+33 1 42 00 18 44",
+    "email": "contacto@maisonlaurent.fr"
+  }
+  </script>
+</head>
+<body class="bg-white text-slate-800">
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-slate-900 focus:text-white focus:px-4 focus:py-2 focus:rounded">Saltar al contenido</a>
+
+  <header class="sticky top-0 z-40 bg-white border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-4 flex flex-wrap items-center gap-4">
+      <a href="index.html" class="text-xl font-semibold tracking-widest">MAISON LAURENT</a>
+      <form class="order-3 w-full sm:order-2 sm:w-auto sm:flex-1 sm:max-w-md" role="search">
+        <label for="buscar" class="sr-only">Buscar productos</label>
+        <input type="search" id="buscar" name="buscar" placeholder="Buscar productos" class="w-full px-4 py-2 bg-slate-100 rounded-full focus:outline-none focus:ring-2 focus:ring-slate-900">
+      </form>
+      <nav class="order-2 ml-auto sm:order-3" aria-label="Cuenta de usuario">
+        <ul class="flex items-center gap-4 text-sm">
+          <li><a href="#" class="hover:underline">Mi cuenta</a></li>
+          <li><a href="carrito.html" class="hover:underline">Carrito (3)</a></li>
+        </ul>
+      </nav>
+    </div>
+    <nav class="border-t border-slate-100" aria-label="Navegación principal">
+      <ul class="mx-auto max-w-7xl px-4 py-3 flex flex-wrap gap-6 text-sm">
+        <li><a href="index.html" class="hover:underline">Inicio</a></li>
+        <li><a href="catalogo.html" class="hover:underline">Catálogo</a></li>
+        <li><a href="producto.html" class="hover:underline">Producto</a></li>
+        <li><a href="carrito.html" class="hover:underline">Carrito</a></li>
+        <li><a href="checkout.html" class="hover:underline">Pagar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="mx-auto max-w-3xl px-4 py-12">
+    <h1 class="text-3xl font-semibold">Finalizar compra</h1>
+
+    <nav aria-label="Progreso de la compra" class="mt-8">
+      <ol class="flex gap-4 text-sm">
+        <li class="flex-1 border-t-4 border-slate-900 pt-3 font-medium" aria-current="step">1. Datos personales</li>
+        <li class="flex-1 border-t-4 border-slate-200 pt-3 text-slate-500">2. Dirección de envío</li>
+        <li class="flex-1 border-t-4 border-slate-200 pt-3 text-slate-500">3. Pago</li>
+      </ol>
+    </nav>
+
+    <form class="mt-10 space-y-12" aria-label="Formulario de compra">
+      <fieldset class="border border-slate-200 rounded-lg p-6">
+        <legend class="px-2 text-lg font-semibold">Paso 1. Datos personales</legend>
+        <div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div>
+            <label for="nombre" class="block text-sm font-medium">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div>
+            <label for="apellidos" class="block text-sm font-medium">Apellidos</label>
+            <input type="text" id="apellidos" name="apellidos" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div>
+            <label for="correo" class="block text-sm font-medium">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div>
+            <label for="telefono" class="block text-sm font-medium">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="border border-slate-200 rounded-lg p-6">
+        <legend class="px-2 text-lg font-semibold">Paso 2. Dirección de envío</legend>
+        <div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <label for="calle" class="block text-sm font-medium">Calle y número</label>
+            <input type="text" id="calle" name="calle" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div class="sm:col-span-2">
+            <label for="complemento" class="block text-sm font-medium">Piso, puerta o indicación adicional</label>
+            <input type="text" id="complemento" name="complemento" class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div>
+            <label for="codigo-postal" class="block text-sm font-medium">Código postal</label>
+            <input type="text" id="codigo-postal" name="codigo-postal" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div>
+            <label for="ciudad" class="block text-sm font-medium">Ciudad</label>
+            <input type="text" id="ciudad" name="ciudad" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div class="sm:col-span-2">
+            <label for="pais" class="block text-sm font-medium">País</label>
+            <select id="pais" name="pais" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+              <option value="fr">Francia</option>
+              <option value="es">España</option>
+              <option value="be">Bélgica</option>
+              <option value="de">Alemania</option>
+              <option value="it">Italia</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="border border-slate-200 rounded-lg p-6">
+        <legend class="px-2 text-lg font-semibold">Paso 3. Pago con tarjeta</legend>
+        <div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <label for="titular" class="block text-sm font-medium">Titular de la tarjeta</label>
+            <input type="text" id="titular" name="titular" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div class="sm:col-span-2">
+            <label for="numero-tarjeta" class="block text-sm font-medium">Número de tarjeta</label>
+            <input type="text" id="numero-tarjeta" name="numero-tarjeta" inputmode="numeric" maxlength="19" required aria-describedby="ayuda-tarjeta" class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+            <p id="ayuda-tarjeta" class="mt-1 text-xs text-slate-600">16 dígitos, sin espacios ni guiones.</p>
+          </div>
+          <div>
+            <label for="caducidad" class="block text-sm font-medium">Caducidad</label>
+            <input type="month" id="caducidad" name="caducidad" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+          <div>
+            <label for="cvv" class="block text-sm font-medium">Código de seguridad</label>
+            <input type="text" id="cvv" name="cvv" inputmode="numeric" maxlength="4" required class="mt-1 w-full px-4 py-2 border border-slate-300 rounded focus:outline-none focus:ring-2 focus:ring-slate-900">
+          </div>
+        </div>
+
+        <div class="mt-6 flex items-start gap-3">
+          <input type="checkbox" id="condiciones" name="condiciones" required class="mt-1">
+          <label for="condiciones" class="text-sm">Acepto las condiciones de venta y la política de devoluciones.</label>
+        </div>
+      </fieldset>
+
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-lg font-semibold">Total a pagar: € 781,00</p>
+        <button type="submit" class="bg-slate-900 text-white px-8 py-3 font-medium rounded hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-900">Confirmar pedido</button>
+      </div>
+
+      <p class="text-sm"><a href="carrito.html" class="hover:underline">Volver al carrito</a></p>
+    </form>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 grid grid-cols-1 gap-8 sm:grid-cols-3">
+      <nav aria-label="Categorías">
+        <h2 class="text-sm font-semibold text-white uppercase tracking-wide">Categorías</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="catalogo.html" class="hover:text-white">Calzado</a></li>
+          <li><a href="catalogo.html" class="hover:text-white">Camisas</a></li>
+          <li><a href="catalogo.html" class="hover:text-white">Pantalones</a></li>
+          <li><a href="catalogo.html" class="hover:text-white">Accesorios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Información legal">
+        <h2 class="text-sm font-semibold text-white uppercase tracking-wide">Legal</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white">Términos y condiciones</a></li>
+          <li><a href="#" class="hover:text-white">Política de privacidad</a></li>
+          <li><a href="#" class="hover:text-white">Sobre la marca</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="contacto-titulo">
+        <h2 id="contacto-titulo" class="text-sm font-semibold text-white uppercase tracking-wide">Contacto</h2>
+        <address class="mt-3 space-y-2 text-sm not-italic">
+          <p>18 Rue de Rivoli, 75004 París</p>
+          <p><a href="mailto:contacto@maisonlaurent.fr" class="hover:text-white">contacto@maisonlaurent.fr</a></p>
+          <p><a href="tel:+33142001844" class="hover:text-white">+33 1 42 00 18 44</a></p>
+        </address>
+      </section>
+    </div>
+    <div class="border-t border-slate-800 px-4 py-6 text-center text-xs">
+      <p>Maison Laurent, prototipo de tienda online.</p>
+    </div>
+  </footer>
+</body>
+</html>
