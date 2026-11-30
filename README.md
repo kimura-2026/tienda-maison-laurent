@@ -39,3 +39,9 @@ Luego abrir `http://localhost:8000`.
 ## Autor
 
 Pedro Cuevas Collante, bootcamp de AI Engineering de 4Geeks Academy.
+
+## Auditoría de rendimiento
+
+![Resultado de Lighthouse: Performance 62, Accesibilidad 100, Buenas prácticas 92, SEO 60](pagespeed-result.png)
+
+Medición con Lighthouse en modo móvil, servida desde GitHub Codespaces. El único fallo de SEO es "Page is blocked from indexing", que viene de la cabecera que añade el proxy de Codespaces al dominio de vista previa. La nota de rendimiento también está condicionada por ese entorno y por las extensiones del navegador.
